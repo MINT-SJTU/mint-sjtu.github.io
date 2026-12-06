@@ -29,6 +29,12 @@
   group:
   link: "https://pikonguwu.github.io/academicpages.github.io/"
 
+- name: Zewei Ye
+  role: PhD Student
+  image: "members/tmp-member.png"
+  period: "2027-"
+  group:
+  link: "https://pikonguwu.github.io/academicpages.github.io/"
 
 
 - name: Yi Li
@@ -69,5 +75,11 @@
   group:
   link: ""
 
+- name: Zile Zhong
+  role: Master Student
+  image: "members/tmp-member.png"
+  period: "2027-"
+  group:
+  link: ""
 
 
